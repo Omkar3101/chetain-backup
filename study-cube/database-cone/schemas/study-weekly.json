@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-04T10:16:32.743Z",
+  "key": "study-weekly",
+  "columns": [
+    {
+      "id": 1,
+      "key": "name",
+      "name": "Name",
+      "type": "text",
+      "options": [],
+      "unit": null,
+      "inputUnit": null,
+      "display": null,
+      "sort": 0,
+      "system": false,
+      "default": null,
+      "locked": true,
+      "doneWhen": null,
+      "progressFrom": null,
+      "displayFormats": null,
+      "placeholder": null,
+      "dateFormat": null,
+      "reminder": null,
+      "includeTime": false,
+      "range": false,
+      "hidden": false,
+      "mentionMode": null,
+      "unlockWhen": null,
+      "mentionSource": null,
+      "derived": null,
+      "derivedTip": null,
+      "pickOnly": false,
+      "optLayout": null,
+      "reminderSound": false
+    },
+    {
+      "id": 2,
+      "key": "week_end",
+      "name": "Week End",
+      "type": "date",
+      "options": [],
+      "unit": null,
+      "inputUnit": null,
+      "display": null,
+      "sort": 1,
+      "system": false,
+      "default": null,
+      "locked": true,
+      "doneWhen": null,
+      "progressFrom": null,
+      "displayFormats": null,
+      "placeholder": null,
+      "dateFormat": null,
+      "reminder": "1d",
+      "includeTime": false,
+      "range": true,
+      "hidden": false,
+      "mentionMode": null,
+      "unlockWhen": null,
+      "mentionSource": null,
+      "derived": null,
+      "derivedTip": null,
+      "pickOnly": false,
+      "optLayout": null,
+      "reminderSound": false
+    },
+    {
+      "id": 3,
+      "key": "status",
+      "name": "Status",
+      "type": "status",
+      "options": [
+        {
+          "id": "not-started",
+          "label": "Not started"
+        },
+        {
+          "id": "in-progress",
+          "label": "In progress"
+        },
+        {
+          "id": "done",
+          "label": "Done"
+        }
+      ],
+      "unit": null,
+      "inputUnit": null,
+      "display": null,
+      "sort": 2,
+      "system": false,
+      "default": null,
+      "locked": true,
+      "doneWhen": null,
+      "progressFrom": null,
+      "displayFormats": null,
+      "placeholder": null,
+      "dateFormat": null,
+      "reminder": null,
+      "includeTime": false,
+      "range": false,
+      "hidden": false,
+      "mentionMode": null,
+      "unlockWhen": null,
+      "mentionSource": null,
+      "derived": null,
+      "derivedTip": null,
+      "pickOnly": false,
+      "optLayout": null,
+      "reminderSound": false
+    },
+    {
+      "id": 4,
+      "key": "category",
+      "name": "Category",
+      "type": "multi-select",
+      "options": [
+        {
+          "id": "study",
+          "label": "Study"
+        },
+        {
+          "id": "foundation",
+          "label": "Foundation"
+        },
+        {
+          "id": "diploma",
+          "label": "Diploma"
+        }
+      ],
+      "unit": null,
+      "inputUnit": null,
+      "display": null,
+      "sort": 3,
+      "system": false,
+      "default": null,
+      "locked": true,
+      "doneWhen": null,
+      "progressFrom": null,
+      "displayFormats": null,
+      "placeholder": null,
+      "dateFormat": null,
+      "reminder": null,
+      "includeTime": false,
+      "range": false,
+      "hidden": false,
+      "mentionMode": null,
+      "unlockWhen": null,
+      "mentionSource": null,
+      "derived": null,
+      "derivedTip": null,
+      "pickOnly": false,
+      "optLayout": null,
+      "reminderSound": false
+    },
+    {
+      "id": 5,
+      "key": "tp_target",
+      "name": "Target TP",
+      "type": "select",
+      "options": [
+        {
+          "id": "1x25",
+          "label": "150 min/week · 25 min/day — 1 × 25 min"
+        },
+        {
+          "id": "2x25",
+          "label": "5 hrs/week · 50 min/day — 2 × 25 min"
+        },
+        {
+          "id": "3x25",
+          "label": "450 min/week · 75 min/day — 3 × 25 min"
+        },
+        {
+          "id": "4x25",
+          "label": "10 hrs/week · 100 min/day — 4 × 25 min"
+        },
+        {
+          "id": "5x25",
+          "label": "750 min/week · 125 min/day — 5 × 25 min"
+        },
+        {
+          "id": "6x25",
+          "label": "15 hrs/week · 150 min/day — 6 × 25 min"
+        },
+        {
+          "id": "7x25",
+          "label": "1050 min/week · 175 min/day — 7 × 25 min"
+        },
+        {
+          "id": "8x25",
+          "label": "20 hrs/week · 200 min/day — 8 × 25 min"
+        },
+        {
+          "id": "1x45",
+          "label": "270 min/week · 45 min/day — 1 × 45 min"
+        },
+        {
+          "id": "2x45",
+          "label": "9 hrs/week · 90 min/day — 2 × 45 min"
+        },
+        {
+          "id": "3x45",
+          "label": "810 min/week · 135 min/day — 3 × 45 min"
+        },
+        {
+          "id": "4x45",
+          "label": "18 hrs/week · 3 hrs/day — 4 × 45 min"
+        },
+        {
+          "id": "5x45",
+          "label": "1350 min/week · 225 min/day — 5 × 45 min"
+        },
+        {
+          "id": "6x45",
+          "label": "27 hrs/week · 270 min/day — 6 × 45 min"
+        },
+        {
+          "id": "7x45",
+          "label": "1890 min/week · 315 min/day — 7 × 45 min"
+        },
+        {
+          "id": "8x45",
+          "label": "36 hrs/week · 6 hrs/day — 8 × 45 min"
+        },
+        {
+          "id": "1x60",
+          "label": "6 hrs/week · 1 hr/day — 1 × 60 min"
+        },
+        {
+          "id": "2x60",
+          "label": "12 hrs/week · 2 hrs/day — 2 × 60 min"
+        },
+        {
+          "id": "3x60",
+          "label": "18 hrs/week · 3 hrs/day — 3 × 60 min"
+        },
+        {
+          "id": "4x60",
+          "label": "24 hrs/week · 4 hrs/day — 4 × 60 min"
+        },
+        {
+          "id": "5x60",
+          "label": "30 hrs/week · 5 hrs/day — 5 × 60 min"
+        },
+        {
+          "id": "6x60",
+          "label": "36 hrs/week · 6 hrs/day — 6 × 60 min"
+        },
+        {
+          "id": "7x60",
+          "label": "42 hrs/week · 7 hrs/day — 7 × 60 min"
+        },
+        {
+          "id": "8x60",
+          "label": "48 hrs/week · 8 hrs/day — 8 × 60 min"
+        }
+      ],
+      "unit": null,
+      "inputUnit": null,
+      "display": null,
+      "sort": 4,
+      "system": false,
+      "default": null,
+      "locked": true,
+      "doneWhen": null,
+      "progressFrom": null,
+      "displayFormats": null,
+      "placeholder": null,
+      "dateFormat": null,
+      "reminder": null,
+      "includeTime": false,
+      "range": false,
+      "hidden": false,
+      "mentionMode": null,
+      "unlockWhen": null,
+      "mentionSource": null,
+      "derived": null,
+      "derivedTip": null,
+      "pickOnly": true,
+      "optLayout": "grid",
+      "reminderSound": false
+    },
+    {
+      "id": 6,
+      "key": "reward",
+      "name": "Weekly Reward",
+      "type": "badge",
+      "options": [],
+      "unit": null,
+      "inputUnit": null,
+      "display": null,
+      "sort": 5,
+      "system": false,
+      "default": null,
+      "locked": true,
+      "doneWhen": null,
+      "progressFrom": null,
+      "displayFormats": null,
+      "placeholder": null,
+      "dateFormat": null,
+      "reminder": null,
+      "includeTime": false,
+      "range": false,
+      "hidden": false,
+      "mentionMode": null,
+      "unlockWhen": null,
+      "mentionSource": null,
+      "derived": null,
+      "derivedTip": null,
+      "pickOnly": false,
+      "optLayout": null,
+      "reminderSound": false
+    },
+    {
+      "id": 7,
+      "key": "phase",
+      "name": "Phase",
+      "type": "mention",
+      "options": [],
+      "unit": null,
+      "inputUnit": null,
+      "display": null,
+      "sort": 6,
+      "system": true,
+      "default": null,
+      "locked": true,
+      "doneWhen": null,
+      "progressFrom": null,
+      "displayFormats": null,
+      "placeholder": null,
+      "dateFormat": null,
+      "reminder": null,
+      "includeTime": false,
+      "range": false,
+      "hidden": false,
+      "mentionMode": "single",
+      "unlockWhen": null,
+      "mentionSource": {
+        "cone": "roadmap",
+        "level": "root"
+      },
+      "derived": null,
+      "derivedTip": null,
+      "pickOnly": false,
+      "optLayout": null,
+      "reminderSound": false
+    },
+    {
+      "id": 8,
+      "key": "task",
+      "name": "Topics",
+      "type": "mention",
+      "options": [],
+      "unit": null,
+      "inputUnit": null,
+      "display": null,
+      "sort": 7,
+      "system": false,
+      "default": null,
+      "locked": true,
+      "doneWhen": null,
+      "progressFrom": null,
+      "displayFormats": null,
+      "placeholder": null,
+      "dateFormat": null,
+      "reminder": null,
+      "includeTime": false,
+      "range": false,
+      "hidden": false,
+      "mentionMode": "multi",
+      "unlockWhen": null,
+      "mentionSource": {
+        "cone": "roadmap",
+        "level": "nested"
+      },
+      "derived": null,
+      "derivedTip": null,
+      "pickOnly": false,
+      "optLayout": null,
+      "reminderSound": false
+    }
+  ],
+  "view": {
+    "showFooterStats": false,
+    "wrapContent": false,
+    "colLines": false,
+    "rowLines": false,
+    "cellAlign": "left",
+    "dbLocked": false,
+    "allowNestedPages": false,
+    "colFilter": "",
+    "visibleRows": 7
+  },
+  "meta": {
+    "title": "Weekly Cone",
+    "description": "Plan your week — pick a Phase, choose its Topics, set a Target TP, and earn the Weekly Reward.",
+    "icon": {
+      "kind": "lucide",
+      "value": "calendar-days"
+    }
+  },
+  "labels": {
+    "newItem": "New Week",
+    "nestedItem": "Nested Week",
+    "emptyTitle": "No Week",
+    "placeholder": "New Week",
+    "nestedPlaceholder": "New Week",
+    "searchPlaceholder": "Search week names…",
+    "searchHint": "Only week names are searched — cell values are not.",
+    "nestedNoun": "week",
+    "nestedNounPlural": "weeks"
+  },
+  "colWidths": {
+    "1": 220,
+    "2": 180,
+    "3": 180,
+    "4": 180,
+    "5": 180,
+    "6": 180,
+    "7": 180,
+    "8": 180
+  },
+  "colStats": {}
+}

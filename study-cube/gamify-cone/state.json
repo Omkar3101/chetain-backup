@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-04T10:16:32.743Z",
+  "snapshot": {
+    "tp": 0,
+    "top": 0,
+    "level": 1,
+    "computedAt": "2026-12-04T10:16:32.743Z"
+  },
+  "claimedRewards": [],
+  "fixed": {},
+  "settings": {
+    "workingDays": 6,
+    "heldMinActiveDays": 4
+  }
+}

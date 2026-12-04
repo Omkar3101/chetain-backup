@@ -1,0 +1,26 @@
+{
+  "id": "00000000-0000-4000-8000-000000000676",
+  "coneInstanceId": "study-roadmap",
+  "kind": "row",
+  "data": {
+    "name": "Machine Learning Practice",
+    "due_date": "",
+    "status": "not-started",
+    "category": [
+      "study",
+      "diploma"
+    ],
+    "goal": [
+      {
+        "kind": "row",
+        "id": "00000000-0000-4000-8000-00000000064e",
+        "label": "Diploma in Data Science"
+      }
+    ],
+    "reward": {}
+  },
+  "page": "00000000-0000-4000-8000-000000000876",
+  "archived": false,
+  "createdAt": "2026-10-26T00:00:00.000Z",
+  "updatedAt": "2026-10-26T00:00:00.000Z"
+}

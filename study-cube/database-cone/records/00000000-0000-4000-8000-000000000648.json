@@ -1,0 +1,18 @@
+{
+  "id": "00000000-0000-4000-8000-000000000648",
+  "coneInstanceId": "study-roadmap",
+  "kind": "row",
+  "data": {
+    "name": "Shell variables, links & the root filesystem",
+    "status": "not-started",
+    "category": [
+      "study",
+      "diploma"
+    ],
+    "reward": {}
+  },
+  "page": "00000000-0000-4000-8000-000000000848",
+  "archived": false,
+  "createdAt": "2026-10-26T00:00:00.000Z",
+  "updatedAt": "2026-10-26T00:00:00.000Z"
+}

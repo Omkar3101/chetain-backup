@@ -1,0 +1,12 @@
+{
+  "id": "00000000-0000-4000-8000-000000000849",
+  "name": "Redirection, pipes, regex & command-line editors",
+  "slug": "w04",
+  "parentId": "00000000-0000-4000-8000-000000000845",
+  "coneInstances": [],
+  "state": "active",
+  "createdAt": "2026-10-26T00:00:00.000Z",
+  "updatedAt": "2026-10-26T00:00:00.000Z",
+  "kind": "page",
+  "spaceworkId": "page-spacework"
+}

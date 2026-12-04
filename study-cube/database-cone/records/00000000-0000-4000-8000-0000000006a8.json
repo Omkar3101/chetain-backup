@@ -1,0 +1,29 @@
+{
+  "id": "00000000-0000-4000-8000-0000000006a8",
+  "coneInstanceId": "study-shelf",
+  "kind": "row",
+  "data": {
+    "name": "Revision",
+    "added_on": "",
+    "category": [
+      "study",
+      "diploma"
+    ],
+    "blocks": [
+      "revision"
+    ],
+    "status": "",
+    "topic": [
+      {
+        "kind": "row",
+        "id": "00000000-0000-4000-8000-000000000601",
+        "label": "Diploma in Programming"
+      }
+    ],
+    "link": ""
+  },
+  "page": "00000000-0000-4000-8000-0000000008a8",
+  "archived": false,
+  "createdAt": "2026-10-26T00:00:00.000Z",
+  "updatedAt": "2026-10-26T00:00:00.000Z"
+}

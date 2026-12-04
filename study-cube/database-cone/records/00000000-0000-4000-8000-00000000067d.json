@@ -1,0 +1,18 @@
+{
+  "id": "00000000-0000-4000-8000-00000000067d",
+  "coneInstanceId": "study-roadmap",
+  "kind": "row",
+  "data": {
+    "name": "Classification on scikit-learn — Multiclass classifier",
+    "status": "not-started",
+    "category": [
+      "study",
+      "diploma"
+    ],
+    "reward": {}
+  },
+  "page": "00000000-0000-4000-8000-00000000087d",
+  "archived": false,
+  "createdAt": "2026-10-26T00:00:00.000Z",
+  "updatedAt": "2026-10-26T00:00:00.000Z"
+}

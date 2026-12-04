@@ -1,0 +1,18 @@
+{
+  "id": "00000000-0000-4000-8000-000000000687",
+  "coneInstanceId": "study-roadmap",
+  "kind": "row",
+  "data": {
+    "name": "Large Language Models that make your work easier and your apps smarter",
+    "status": "not-started",
+    "category": [
+      "study",
+      "diploma"
+    ],
+    "reward": {}
+  },
+  "page": "00000000-0000-4000-8000-000000000887",
+  "archived": false,
+  "createdAt": "2026-10-26T00:00:00.000Z",
+  "updatedAt": "2026-10-26T00:00:00.000Z"
+}

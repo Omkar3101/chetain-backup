@@ -1,0 +1,12 @@
+{
+  "id": "00000000-0000-4000-8000-000000000888",
+  "name": "Data Sourcing — get data from the web, files, and databases",
+  "slug": "w04",
+  "parentId": "00000000-0000-4000-8000-000000000884",
+  "coneInstances": [],
+  "state": "active",
+  "createdAt": "2026-10-26T00:00:00.000Z",
+  "updatedAt": "2026-10-26T00:00:00.000Z",
+  "kind": "page",
+  "spaceworkId": "page-spacework"
+}

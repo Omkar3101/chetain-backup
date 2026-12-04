@@ -1,0 +1,18 @@
+{
+  "id": "00000000-0000-4000-8000-00000000066d",
+  "coneInstanceId": "study-roadmap",
+  "kind": "row",
+  "data": {
+    "name": "Estimation — MLE and Bayesian estimation, Gaussian Mixture",
+    "status": "not-started",
+    "category": [
+      "study",
+      "diploma"
+    ],
+    "reward": {}
+  },
+  "page": "00000000-0000-4000-8000-00000000086d",
+  "archived": false,
+  "createdAt": "2026-10-26T00:00:00.000Z",
+  "updatedAt": "2026-10-26T00:00:00.000Z"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "00000000-0000-4000-8000-00000000060f",
+  "coneInstanceId": "study-roadmap",
+  "kind": "row",
+  "data": {
+    "name": "Programming, Data Structures and Algorithms using Python",
+    "due_date": "",
+    "status": "not-started",
+    "category": [
+      "study",
+      "diploma"
+    ],
+    "goal": [
+      {
+        "kind": "row",
+        "id": "00000000-0000-4000-8000-000000000601",
+        "label": "Diploma in Programming"
+      }
+    ],
+    "reward": {}
+  },
+  "page": "00000000-0000-4000-8000-00000000080f",
+  "archived": false,
+  "createdAt": "2026-10-26T00:00:00.000Z",
+  "updatedAt": "2026-10-26T00:00:00.000Z"
+}

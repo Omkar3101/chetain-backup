@@ -1,0 +1,21 @@
+{
+  "id": "00000000-0000-4000-8000-000000000600",
+  "coneInstanceId": "study-goal",
+  "kind": "row",
+  "data": {
+    "name": "I complete IITM BS Diploma",
+    "target_date": "",
+    "status": "not-started",
+    "category": [
+      "study",
+      "diploma"
+    ],
+    "victory": "2 diplomas · 54 credits · 18 courses cleared",
+    "visual": "",
+    "gift": {}
+  },
+  "page": "00000000-0000-4000-8000-000000000800",
+  "archived": false,
+  "createdAt": "2026-10-26T00:00:00.000Z",
+  "updatedAt": "2026-10-26T00:00:00.000Z"
+}

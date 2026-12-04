@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-04T10:39:47.850Z",
+  "id": "study-roadmap",
+  "name": "Month",
+  "sourceKey": "study-roadmap",
+  "sort": 0,
+  "type": "table",
+  "panel": "plan",
+  "filters": [],
+  "sortBy": {
+    "key": null,
+    "dir": "asc"
+  },
+  "hiddenColumns": [],
+  "layout": {
+    "showFooterStats": false,
+    "wrapContent": false,
+    "colLines": false,
+    "rowLines": false,
+    "cellAlign": "left",
+    "colFilter": ""
+  },
+  "state": "active",
+  "trashedAt": null
+}

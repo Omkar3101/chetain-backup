@@ -1,0 +1,23 @@
+{
+  "id": "chat_144ead24-aae2-4d6b-8ec3-564acda690bc",
+  "title": "Hi",
+  "createdAt": "2026-12-04T15:31:50.442Z",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "updatedAt": "2026-12-04T15:32:03.084Z",
+  "messages": [
+    {
+      "id": "045ddf94-368d-48af-8fd7-dcd7e8f3f520",
+      "role": "user",
+      "text": "hi",
+      "createdAt": "2026-12-04T15:31:50.442Z"
+    },
+    {
+      "id": "fc1bb76c-3009-4995-ac7d-e6dbe55eb108",
+      "role": "assistant",
+      "text": "Hi! Main Chet hoon, aapka CHETAIN workspace assistant. Bataiye, aaj padhai mein kya help karoon?",
+      "createdAt": "2026-12-04T15:31:50.442Z",
+      "ms": 3493
+    }
+  ]
+}
